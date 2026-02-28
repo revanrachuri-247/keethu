@@ -1,0 +1,200 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Keethu ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1e1e2f, #3a3a6a);
+    color: white;
+    text-align: center;
+    scroll-behavior: smooth;
+}
+
+.section {
+    padding: 100px 20px;
+}
+
+h1 {
+    font-size: 42px;
+}
+
+.card {
+    background: rgba(255,255,255,0.1);
+    padding: 25px;
+    margin: 20px auto;
+    width: 85%;
+    max-width: 650px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    line-height: 1.6;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    width: 90%;
+    margin: auto;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* Lightbox */
+#lightbox {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    padding-top: 50px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+}
+
+#lightbox img {
+    max-width: 80%;
+    max-height: 80%;
+    border-radius: 15px;
+}
+
+button {
+    padding: 14px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 30px;
+    background: #ff4b7d;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff2e63;
+}
+</style>
+</head>
+
+<body>
+
+<div class="section">
+    <h1>For Keethu ❤️</h1>
+    <p>I always loved U very much</p>
+</div>
+
+<div class="section">
+    <h2>GURTHUNNAYA IVANNI</h2>
+    <div class="gallery">
+        <img src="images/pic1.jpeg" onclick="openLightbox(this.src)">
+        <img src="images/pic2.jpeg" onclick="openLightbox(this.src)">
+        <img src="images/pic3.jpeg" onclick="openLightbox(this.src)">
+        <img src="images/pic4.jpeg" onclick="openLightbox(this.src)">
+        <img src="images/pic5.jpeg" onclick="openLightbox(this.src)">
+        <img src="images/pic6.jpeg" onclick="openLightbox(this.src)">
+        <img src="images/pic7.jpeg" onclick="openLightbox(this.src)">
+</div>
+</div>
+
+<div class="section">
+    <h2>WHAT I WANTED TO SAY</h2>
+    <div class="card">
+        I know I haven’t expressed my love these days, the way I should.
+        Sometimes I got comfortable.
+        Sometimes I raised my voice.
+        That’s on me.
+        <br><br>
+        My feelings never reduced.
+        Only my expression did.
+        And I’m choosing to show you better.
+
+    </div>
+</div>
+
+<div class="section">
+    <h2>NA PROMISE IDHI</h2>
+    <div class="card">
+        Ippatinundi edhunna pakka manchiga cheptha. 
+        Assal na temper kolponu nee peace ponikey reason nenu matram eppatiki kanu.
+        Ippudu nannu nijanga nammu, Assal granted tiskonu bangaram.
+        Eppatinundi na words laney kadhu na annitla chupiyanikey try chestha ninnu love chestunna ani.Nak telsu chaala sarlu nenu sarigga matladaley neethoni behave cheyyaley manchiga nijanga vatannitiki chaala bad feel aiythunna. 
+        From now on I'm never letting u down ,I love U ,I love Keethu for who she is I want to be the man that Keethu wants me to be.
+        I finally realised thats the whole point of this relationship,I love you Keethu 
+    </div>
+</div>
+
+<div class="section">
+    <button onclick="showMessage()">One Last Thing ❤️</button>
+    <p id="secret" style="display:none; font-size:22px; margin-top:20px;">
+        Keethu… I love you very, very much.
+        And I’m serious about us.
+        VERY VERY VERY MUCH LOVE TO MY PUTTU MACHA,Muahhhh
+    </p>
+</div>
+
+<div class="section">
+    <button onclick="revealLetter()">MANA FUTURE KOSAM ❤️</button>
+    
+    <div id="futureLetter" style="display:none; margin-top:40px;">
+        <h2>A Letter To Future Us</h2>
+        <div class="card">
+            To us, 5 years from now…
+        <br><br>
+        I hope we’re still choosing each other every single day.
+        I hope I learned to control my emotions.
+        I hope I became the man she feels safe with — not scared of losing.
+        <br><br>
+        Keethu, if you're reading this in the future,
+        I hope I proved through actions that my love was never temporary.
+        <br><br>
+        And if we ever had hard days,
+        I hope we remembered all the promises we've made eachother since the day this started,never letting all these promises go in vain.
+        <br><br>
+        No matter what stage we’re in,
+        I want us to grow — not drift.
+        I want U to be my wife "MY EVERYTHING" forever.
+        Eppatiki na bangaramey Keethu.
+
+        Nuv Future la chaduvuthav ga appudu realise aiythav asal chaala manchi pani chesna, Aa IPE la kanpichinodi insta vethiki ani
+        I want the both of us to be the best selves of us in the next five years.
+        I pray whatever the eternal power exists to give us the strength to fight all the huddles, that come in our way from loving eachother so hard forever
+        I want us to be the best couple people ever known;the couple who loved eachother everyday till their last breath ani.
+        </div>
+    </div>
+</div>
+<script>
+function showMessage() {
+    document.getElementById("secret").style.display = "block";
+}
+
+function revealLetter() {
+    document.getElementById("futureLetter").style.display = "block";
+}
+
+function openLightbox(src) {
+    document.getElementById("lightbox-img").src = src;
+    document.getElementById("lightbox").style.display = "block";
+}
+
+function closeLightbox() {
+    document.getElementById("lightbox").style.display = "none";
+}
+</script>
+
+</body>
+</html>
+</body>
+</html>
