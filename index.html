@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -91,13 +91,24 @@ button:hover {
 
 <body>
 
+<!-- PASSWORD SECTION -->
+<div id="passwordSection" style="text-align:center; margin-top:150px;">
+    <h2>Enter the password BABY💌</h2>
+    <input type="password" id="passwordInput" placeholder="Muahhhhh">
+    <br><br>
+    <button onclick="checkPassword()">Enter</button>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="mainContent" style="display:none;">
+
 <div class="section">
     <h1>For Keethu ❤️</h1>
     <p>I always loved U very much</p>
 </div>
 
 <div class="section">
-    <h2>GURTHUNNAYA IVANNI</h2>
+    <h2>NA BANGARAMEY NUVVU</h2>
     <div class="gallery">
         <img src="images/pic1.jpeg" onclick="openLightbox(this.src)">
         <img src="images/pic2.jpeg" onclick="openLightbox(this.src)">
@@ -106,13 +117,13 @@ button:hover {
         <img src="images/pic5.jpeg" onclick="openLightbox(this.src)">
         <img src="images/pic6.jpeg" onclick="openLightbox(this.src)">
         <img src="images/pic7.jpeg" onclick="openLightbox(this.src)">
-</div>
+    </div>
 </div>
 
 <div class="section">
     <h2>WHAT I WANTED TO SAY</h2>
     <div class="card">
-        I know I haven’t expressed my love these days, the way I should.
+        I know I haven’t expressed my love these days the way I should.
         Sometimes I got comfortable.
         Sometimes I raised my voice.
         That’s on me.
@@ -120,34 +131,35 @@ button:hover {
         My feelings never reduced.
         Only my expression did.
         And I’m choosing to show you better.
-
     </div>
 </div>
-
 <div class="section">
     <h2>NA PROMISE IDHI</h2>
     <div class="card">
         Ippatinundi edhunna pakka manchiga cheptha. 
         Assal na temper kolponu nee peace ponikey reason nenu matram eppatiki kanu.
         Ippudu nannu nijanga nammu, Assal granted tiskonu bangaram.
-        Eppatinundi na words laney kadhu na annitla chupiyanikey try chestha ninnu love chestunna ani.Nak telsu chaala sarlu nenu sarigga matladaley neethoni behave cheyyaley manchiga nijanga vatannitiki chaala bad feel aiythunna. 
-        From now on I'm never letting u down ,I love U ,I love Keethu for who she is I want to be the man that Keethu wants me to be.
-        I finally realised thats the whole point of this relationship,I love you Keethu 
+        Eppatinundi na words laney kadhu na annitla chupiyanikey try chestha ninnu love chestunna ani.
+        Nak telsu chaala sarlu nenu sarigga matladaley neethoni behave cheyyaley manchiga nijanga vatannitiki chaala bad feel aiythunna. 
+        From now on I'm never letting u down.
+        I love U.
+        I love Keethu for who she is.
+        I want to be the man that Keethu wants me to be.
+        I finally realised that’s the whole point of this relationship.
+        I love you Keethu.
     </div>
 </div>
-
 <div class="section">
     <button onclick="showMessage()">One Last Thing ❤️</button>
     <p id="secret" style="display:none; font-size:22px; margin-top:20px;">
         Keethu… I love you very, very much.
         And I’m serious about us.
-        VERY VERY VERY MUCH LOVE TO MY PUTTU MACHA,Muahhhh
+        VERY VERY VERY MUCH LOVE TO MY PUTTU MACHA, Muahhhh
     </p>
 </div>
 
 <div class="section">
-    <button onclick="revealLetter()">MANA FUTURE KOSAM ❤️</button>
-    
+    <button onclick="revealLetter()">TO FUTURE BUBBY AND KEETHU ❤️</button>
     <div id="futureLetter" style="display:none; margin-top:40px;">
         <h2>A Letter To Future Us</h2>
         <div class="card">
@@ -167,15 +179,35 @@ button:hover {
         I want us to grow — not drift.
         I want U to be my wife "MY EVERYTHING" forever.
         Eppatiki na bangaramey Keethu.
-
+        <br><br>
         Nuv Future la chaduvuthav ga appudu realise aiythav asal chaala manchi pani chesna, Aa IPE la kanpichinodi insta vethiki ani
         I want the both of us to be the best selves of us in the next five years.
         I pray whatever the eternal power exists to give us the strength to fight all the huddles, that come in our way from loving eachother so hard forever
         I want us to be the best couple people ever known;the couple who loved eachother everyday till their last breath ani.
+
         </div>
     </div>
 </div>
+
+</div>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img">
+</div>
+
 <script>
+function checkPassword() {
+    var password = document.getElementById("passwordInput").value;
+
+    if(password === "16022025") {
+        document.getElementById("passwordSection").style.display = "none";
+        document.getElementById("mainContent").style.display = "block";
+    } else {
+        alert("Wrong password 💔");
+    }
+}
+
 function showMessage() {
     document.getElementById("secret").style.display = "block";
 }
@@ -194,7 +226,5 @@ function closeLightbox() {
 }
 </script>
 
-</body>
-</html>
 </body>
 </html>
